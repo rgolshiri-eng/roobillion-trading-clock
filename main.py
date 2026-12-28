@@ -1,3 +1,4 @@
+import math
 import tkinter as tk
 from tkinter import ttk, colorchooser, messagebox
 from datetime import datetime, date, time, timedelta
@@ -120,7 +121,7 @@ class TradingClockApp:
         self.sync_ntp(silent=True)
 
     def apply_icon(self, window):
-        try: window.iconbitmap(str(resource_path("assets/roobillion_clock.ico")))
+        try: window.iconbitmap(str(resource_path("roobillion_clock.ico")))
         except Exception: pass
 
     def now(self):
